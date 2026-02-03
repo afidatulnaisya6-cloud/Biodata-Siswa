@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata Diri Siswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<table class="header" width="100%">
+    <tr>
+        <td class="judul">🌤️ BIODATA DIRI SISWA 🌤️</td>
+    </tr>
+</table>
+
+<!-- KONTEN UTAMA -->
+<table class="main" width="100%">
+    <tr>
+        <!-- FOTO -->
+        <td class="foto">
+            <img src="foto.png" alt="Foto Siswa" class="foto-img">
+        </td>
+
+        <!-- FORM BIODATA -->
+        <td class="form">
+            <form onsubmit="return false;">
+                <table class="form-table">
+                    <tr>
+                        <td><label>Nama Lengkap</label></td>
+                        <td>
+                            <!-- onkeyup -->
+                            <input
+                                type="text"
+                                id="nama"
+                                placeholder="Masukkan nama lengkap"
+                                onkeyup="ketikNama(this.value)">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label>Tempat, Tanggal Lahir</label></td>
+                        <td>
+                            <input type="text" id="ttl" placeholder="Contoh: Jakarta, 12 Januari 2005">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label>Jenis Kelamin</label></td>
+                        <td>
+                            <input type="radio" name="jk" value="Laki-laki"> Laki-laki
+                            <input type="radio" name="jk" value="Perempuan"> Perempuan
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label>Alamat</label></td>
+                        <td>
+                            <textarea id="alamat" placeholder="Masukkan alamat lengkap"></textarea>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label>Email</label></td>
+                        <td>
+                            <input type="email" id="email" placeholder="Masukkan email aktif">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label>Hobi</label></td>
+                        <td>
+                            <input type="text" id="hobi" placeholder="Contoh: Membaca, Menulis">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2" align="center">
+                            <!-- onclick -->
+                            <button type="button" onclick="simpanBiodata()">
+                                💾 Simpan Biodata
+                            </button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </td>
+    </tr>
+</table>
+
+<!-- JavaScript External -->
+<script src="main.js"></script>
+</body>
+</html>
